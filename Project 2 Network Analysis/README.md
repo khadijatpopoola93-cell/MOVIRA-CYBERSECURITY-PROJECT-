@@ -14,11 +14,11 @@ To use Nmap and Zenmap to scan a computer and identify active hosts, open ports 
 
 3. Procedure
 
-1. Nmap and Zenmap were installed and launched successfully.
-2. The Nmap version was confirmed using the command "nmap --version".
-3. A scan was performed on the local computer using the loopback IP address "127.0.0.1".
-4. An additional scan was performed on "scanme.nmap.org".
-5. The results were examined to identify open ports and their associated services.
+i. Nmap and Zenmap were installed and launched successfully.
+ii. The Nmap version was confirmed using the command "nmap --version".
+iii. A scan was performed on the local computer using the loopback IP address "127.0.0.1".
+iv. An additional scan was performed on "scanme.nmap.org".
+v. The results were examined to identify open ports and their associated services.
 
 4. Nmap Version Confirmation
 
