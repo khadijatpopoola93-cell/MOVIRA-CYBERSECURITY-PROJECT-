@@ -26,7 +26,7 @@ The installation was confirmed using the command "nmap --version". The output di
 
 Evidence 1: Nmap Version Confirmation
 
-[Insert Screenshot 1 here]
+![Nmap Version Confirmation](IMG-20261215-WA0018.jpg)
 
 5. Local Computer Scan
 
