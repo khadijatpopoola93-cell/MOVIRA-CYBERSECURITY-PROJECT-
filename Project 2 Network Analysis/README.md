@@ -24,8 +24,7 @@ To use Nmap and Zenmap to scan a computer and identify active hosts, open ports 
 
 The installation was confirmed using the command "nmap --version". The output displayed Nmap version 7.993, indicating that the software was successfully installed.
 
-Evidence 1: 
-IMG-20261218-WA0015.jpg
+Evidence 1: ![Nmap Version](../IMG-20261215-WA0018.jpg)
 
 5. Local Computer Scan
 
@@ -48,9 +47,7 @@ Explanation of Findings:
 
 The results showed that three ports were open, while 997 ports were closed among the 1,000 TCP ports scanned.
 
-Evidence 2: Localhost Scan Results
-
-[Insert Screenshot 2 here]
+Evidence 2: ![Localhost Scan](../IMG-20261215-WA0021.jpg)
 
 6. External Test Host Scan
 
@@ -73,9 +70,7 @@ Explanation of Findings:
 
 The scan identified five open TCP ports associated with different services. These included SSH for secure remote access, HTTP for web communication and Submission for email submission.
 
-Evidence 3: scanme.nmap.org Scan Results
-
-[Insert Screenshot 3 here]
+Evidence 3: ![scanme.nmap.org Scan](../IMG-20261218-WA0015.jpg)
 
 7. Conclusion
 
