@@ -24,8 +24,7 @@ To use Nmap and Zenmap to scan a computer and identify active hosts, open ports 
 
 The installation was confirmed using the command "nmap --version". The output displayed Nmap version 7.993, indicating that the software was successfully installed.
 
-Evidence 1: Nmap Version Confirmation
-Nmap Version Confirmation 
+Evidence 1: 
 IMG-20261218-WA0015.jpg
 
 5. Local Computer Scan
