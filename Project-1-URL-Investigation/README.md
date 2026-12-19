@@ -52,7 +52,8 @@ C. Other Tools Attempted
 
 The scans could not be completed, so no findings were obtained from these platforms.
 
-Screenshots 3–4: Available error messages. The Test.Tools.com screenshot can be included if available.
+Screenshots 3–4: Screenshot_20261216-184022_1.png
+
 
 3. Suspicious Characteristics
 
