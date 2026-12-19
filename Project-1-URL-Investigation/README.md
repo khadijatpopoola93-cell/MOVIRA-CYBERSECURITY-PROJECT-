@@ -42,6 +42,7 @@ Findings:
 Explanation: Talos gave the website a neutral reputation. This does not guarantee that it is completely safe.
 
 Screenshot 2: Cisco Talos results.
+![Cisco Talos results](../Screenshot_20261219-131209_1.png)
 
 C. Other Tools Attempted
 
