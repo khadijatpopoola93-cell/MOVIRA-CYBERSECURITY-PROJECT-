@@ -148,3 +148,25 @@ The practical exercise demonstrated how Wireshark can be used to capture and ana
 
 Wireshark Capture Evidence.
 ![Wireshark Network Traffic Analysis](../IMG-20261215-WA0016.jpg)
+
+------------
+Section C: Recommendations
+
+From the scans and network traffic analysis carried out, I recommend the following:
+
+1. Unnecessary open ports should be closed to reduce possible security risks.
+2. Firewalls should be properly configured to help protect computers and networks.
+3. Important services running on a computer should be secured and accessed only by authorised users.
+4. Network traffic should be monitored regularly to identify unusual activities.
+5. Computers and applications should be updated regularly to improve security.
+6. Network scanning should only be carried out on systems where permission has been granted.
+
+Overall Conclusion
+
+This project helped me gain practical knowledge of network scanning and network traffic analysis.
+
+Using Nmap and Zenmap, I was able to scan my local computer and the authorised test host, "scanme.nmap.org", and identify their open ports and services.
+
+With Wireshark, I captured network traffic and examined the source and destination IP addresses as well as the protocols involved in communication.
+
+Overall, the exercises helped me understand how these tools are used in basic network analysis and cybersecurity.
