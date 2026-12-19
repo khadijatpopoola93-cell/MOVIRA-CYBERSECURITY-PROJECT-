@@ -52,8 +52,13 @@ C. Other Tools Attempted
 
 The scans could not be completed, so no findings were obtained from these platforms.
 
-Screenshots 3–4: Screenshot_20261216-184022_1.png
+Screenshots 3–4: **Pentest-Tools.com**
 
+![Pentest-Tools result](../Screenshot_20261216-184022_1.png)
+
+**SecurityHeaders**
+
+![SecurityHeaders result](../Screenshot_20261216-194905_1.png)
 
 3. Suspicious Characteristics
 
