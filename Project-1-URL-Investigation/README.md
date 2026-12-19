@@ -71,3 +71,65 @@ The neutral Talos reputation and unclassified URLScan result do not establish th
 The investigation identified itsecgames.com as a website hosting bWAPP, a deliberately vulnerable application for cybersecurity training. URLScan.io returned no classification, while Cisco Talos gave it a neutral reputation.
 
 The results did not confirm that the website was malicious. However, its intentionally vulnerable design makes caution necessary.
+
+
+------------
+
+SECTION 1: URL INVESTIGATION
+
+URL 2: https://facebook.com/account/login/verify
+
+1. Introduction
+
+The URL was investigated using cybersecurity tools to check its reputation, domain information and possible security concerns.
+
+2. Tools Used and Findings
+
+A. URLScan.io
+
+Findings:
+
+- Hostname age: Over 13 years.
+- Hostname scans: More than 10,000.
+- No malicious verdicts reported.
+- The specific URL had never been scanned before.
+
+Explanation: The hostname has a long history and no malicious verdict was reported. However, this does not guarantee that the specific page is safe.
+
+B. Cisco Talos Intelligence
+
+Findings:
+
+- Network owner: Meta Platforms Ireland Limited.
+- Web reputation: Trusted.
+- Category: Social Networking.
+- Block-list status: Unavailable.
+
+Explanation: Cisco Talos recognised the domain as Facebook and gave it a Trusted reputation. However, its block-list status could not be confirmed.
+
+C. Pentest-Tools.com – Website Scanner (Light)
+
+Findings:
+
+- 43 tests performed.
+- 0 critical, 0 high and 0 medium findings.
+- 1 low-risk finding: robots.txt found.
+- 2 informational findings: security.txt missing and server technology detected (HSTS, DigiCert and HTTP/3).
+
+Explanation: The scan found no critical, high or medium issues. The robots.txt file provides instructions for web crawlers, while security.txt helps security researchers find vulnerability-reporting information. The scan was limited and did not perform deeper active vulnerability tests.
+
+3. Suspicious URL Characteristics
+
+The path "/account/login/verify" suggests an account verification process. Such paths can be imitated in phishing attacks to steal login details. However, this alone does not prove that the URL is malicious.
+
+4. Conclusion
+
+The investigation identified the URL as part of the genuine facebook.com domain. URLScan.io reported no malicious verdicts, Cisco Talos rated the domain Trusted, and Pentest-Tools reported no critical, high or medium findings in its light scan.
+
+Based on the available results, the URL was not confirmed to be malicious. However, these findings do not guarantee that the specific page is safe.
+
+5. Screenshot Evidence
+
+1. URLScan.io – hostname and URL information.
+2. Cisco Talos – domain ownership and reputation.
+3. Pentest-Tools – scan summary and findings.
