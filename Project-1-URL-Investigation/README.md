@@ -221,7 +221,21 @@ Overall, the website was not confirmed to be malicious, but the identified weakn
 
 5. Screenshot Evidence
 
-1. URLScan.io – Website scan results.
-2. Cisco Talos – Website reputation results.
-3. Pentest-Tools – Scan summary and vulnerability findings.
+I. URLScan.io – Website scan results.
+ii. Cisco Talos – Website reputation results.
+iii. Pentest-Tools – Scan summary and vulnerability findings.
+
+### 5. Screenshot Evidence
+
+**1. URLScan.io – Website Scan Results**
+
+![URLScan.io](../Screenshot_20261219-180149_1.png)
+
+**2. Pentest-Tools – Website Scanner Results**
+
+![Pentest-Tools](../Screenshot_20261219-182351_1.png)
+
+**3. Cisco Talos – Website Reputation Results**
+
+![Cisco Talos](../Screenshot_20261219-182946_1.png)
 
