@@ -23,6 +23,13 @@ Findings:
 Explanation: The scan showed that the website communicates with multiple IP addresses and uses HTTPS. URLScan.io did not classify it as safe or malicious.
 
 Screenshot 1: URLScan.io scan results.
+**Screenshot 1: URLScan.io scan results**
+
+![URLScan results](../Screenshot_20261216-182329.png)
+
+**Screenshot 2: Additional scan details**
+
+![URLScan details](../Screenshot_20261216-182318.png)
 
 B. Cisco Talos Intelligence
 
