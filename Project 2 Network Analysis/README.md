@@ -83,13 +83,7 @@ Evidence 3: scanme.nmap.org Scan Results
 
 The exercise demonstrated how Nmap and Zenmap can be used to identify active hosts, open ports and network services. It improved my understanding of network scanning and the interpretation of port states.
 
-
-
-
-
-
-
-
+------
 SECTION B: WIRESHARK NETWORK TRAFFIC ANALYSIS
 
 1. Aim
@@ -122,12 +116,13 @@ A. Identification of Source and Destination IP Addresses
 
 The following IP addresses were observed during the capture:
 
-Source IP Address| Destination IP Address
-192.168.11.33| 142.251.216.34
-192.168.11.33| 142.251.47.97
-142.251.51.120| 192.168.11.33
-192.168.11.33| 142.250.129.100
-172.217.76.188| 192.168.11.33
+| Source IP Address | Destination IP Address |
+|---|---|
+| 192.168.11.33 | 142.251.216.34 |
+| 192.168.11.33 | 142.251.47.97 |
+| 142.251.51.120 | 192.168.11.33 |
+| 192.168.11.33 | 142.250.129.100 |
+| 172.217.76.188 | 192.168.11.33 |
 
 The address "192.168.11.33" represented the local computer, while the other addresses represented remote network endpoints.
 
