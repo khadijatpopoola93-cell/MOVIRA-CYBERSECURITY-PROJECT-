@@ -37,10 +37,10 @@ A scan was performed on the local computer using the IP address "127.0.0.1". The
 
 Results:
 
-Port| State| Service
-135/tcp| Open| MSRPC
-445/tcp| Open| Microsoft-DS
-5357/tcp| Open| WSDAPI
+Port      State  Service
+135/tcp   Open   MSRPC
+445/tcp   Open   Microsoft-DS
+5357/tcp  Open   WSDAPI
 
 The scan also reported 997 closed TCP ports.
 
@@ -63,12 +63,12 @@ The scan confirmed that the host was active.
 
 Results:
 
-Port| State| Service
-22/tcp| Open| SSH
-80/tcp| Open| HTTP
-587/tcp| Open| Submission
-9929/tcp| Open| Nping-echo
-31337/tcp| Open| Elite
+Port|     State|   Service
+22/tcp     Open    SSH
+80/tcp     Open    HTTP
+587/tcp    Open    Submission
+9929/tcp   Open    Nping-echo
+31337/tcp  Open    Elite
 
 Some other ports were reported as filtered, meaning Nmap could not determine whether they were open or closed because of packet filtering.
 
@@ -82,3 +82,60 @@ Evidence 3: scanme.nmap.org Scan Results
 7. Conclusion
 
 The exercise demonstrated how Nmap and Zenmap can be used to identify active hosts, open ports and network services. It improved my understanding of network scanning and the interpretation of port states.
+
+
+SECTION B: WIRESHARK NETWORK TRAFFIC ANALYSIS
+
+1. Aim
+
+To capture and analyse network traffic using Wireshark and identify source IP addresses, destination IP addresses and communication protocols.
+
+2. Tools Used
+
+- Wireshark 5.0.0
+- Google Chrome
+- Windows 10 computer with Wi-Fi connection
+
+3. Procedure
+
+i. Wireshark 5.0.0 was installed and opened successfully.
+ii. The Wi-Fi network interface was selected.
+iii. Live network traffic capture was started.
+iv. Google Chrome was opened on the same computer to generate network traffic.
+v. The captured packets were examined to identify source addresses, destination addresses and protocols.
+vi. The capture was stopped and saved in ".pcapng" format for further analysis.
+
+4. Results and Observations
+
+A. Identification of Source and Destination IP Addresses
+
+The following IP addresses were observed during the capture:
+
+Source IP Address| Destination IP Address
+192.168.11.33| 142.251.216.34
+192.168.11.33| 142.251.47.97
+142.251.51.120| 192.168.11.33
+192.168.11.33| 142.250.129.100
+172.217.76.188| 192.168.11.33
+
+The address "192.168.11.33" represented the local computer, while the other addresses represented remote network endpoints.
+
+B. Identification of Protocols
+
+The following protocols were observed:
+
+1. TCP (Transmission Control Protocol): Provides reliable communication between devices over a network.
+2. QUIC: Supports fast and secure internet communication.
+3. IPv6 (Internet Protocol Version 6): Provides an addressing system for network communication.
+
+TCP and QUIC appeared in the main packet list, while IPv6 was observed in the selected packet details.
+
+C. Packet Capture Results
+
+A total of 4,776 packets were captured, with zero dropped packets.
+
+The capture was saved in ".pcapng" format for further analysis.
+
+5. Conclusion
+
+The practical exercise demonstrated how Wireshark can be used to capture and analyse live network traffic. Source and destination IP addresses were identified, and different protocols, including TCP and QUIC, were observed. The exercise improved my understanding of how devices communicate across a network.
