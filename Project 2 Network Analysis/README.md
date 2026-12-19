@@ -38,11 +38,9 @@ A scan was performed on the local computer using the IP address "127.0.0.1". The
 Results:
 | Port | State | Service |
 |---|---|---|
-| 22/tcp | Open | SSH |
-| 80/tcp | Open | HTTP |
-| 587/tcp | Open | Submission |
-| 9929/tcp | Open | Nping-echo |
-| 31337/tcp | Open | Elite |
+| 135/tcp | Open | MSRPC |
+| 445/tcp | Open | Microsoft-DS |
+| 5357/tcp | Open | WSDAPI |
 
 The scan also reported 997 closed TCP ports.
 
@@ -64,13 +62,13 @@ An additional scan was performed on "scanme.nmap.org", a test host provided by N
 The scan confirmed that the host was active.
 
 Results:
-
-Port|     State|   Service
-22/tcp     Open    SSH
-80/tcp     Open    HTTP
-587/tcp    Open    Submission
-9929/tcp   Open    Nping-echo
-31337/tcp  Open    Elite
+| Port | State | Service |
+|---|---|---|
+| 22/tcp | Open | SSH |
+| 80/tcp | Open | HTTP |
+| 587/tcp | Open | Submission |
+| 9929/tcp | Open | Nping-echo |
+| 31337/tcp | Open | Elite |
 
 Some other ports were reported as filtered, meaning Nmap could not determine whether they were open or closed because of packet filtering.
 
