@@ -130,9 +130,11 @@ Based on the available results, the URL was not confirmed to be malicious. Howev
 
 5. Screenshot Evidence
 
-1. URLScan.io – hostname and URL information.
-2. Cisco Talos – domain ownership and reputation.
-3. Pentest-Tools – scan summary and findings.
+I. URLScan.io – hostname and URL information.
+
+ii. Cisco Talos – domain ownership and reputation.
+
+iii. Pentest-Tools – scan summary and findings.
 
 ---
 1. Cisco Talos
@@ -143,3 +145,83 @@ Based on the available results, the URL was not confirmed to be malicious. Howev
 
 3. Pentest-Tools
 ![Pentest-Tools](../Screenshot_20261219-140636_1.png)
+
+
+
+---------------------------
+
+URL 3: https://www.irobot.com/
+
+1. Introduction
+
+The website was investigated using cybersecurity tools to examine its domain information, reputation and possible security weaknesses.
+
+2. Tools Used and Findings
+
+A. URLScan.io
+
+Findings:
+
+- Domain age: 11 years.
+- Main IP address: 104.18.125.237.
+- Network provider: Cloudflare Inc.
+- URLScan verdict: No classification.
+- Google Safe Browsing: No classification.
+- 275 HTTP transactions.
+- 39 IP addresses across 5 countries.
+- 97% HTTPS traffic.
+
+Explanation:
+
+The website uses HTTPS for most of its traffic and communicates with several external servers. However, URLScan.io did not classify the website as safe or malicious.
+
+B. Cisco Talos Intelligence
+
+Findings:
+
+- Web reputation: Favourable.
+- Website category: Business and Industry.
+
+Explanation:
+
+Cisco Talos reported a favourable reputation for the website. This indicates that the website has a positive reputation according to Talos, but it does not guarantee that the website is completely secure.
+
+C. Pentest-Tools.com – Website Scanner (Light)
+
+Findings:
+
+- 44 tests performed.
+- 1 High-risk finding.
+- 2 Medium-risk findings.
+- 5 Low-risk findings.
+- 3 Informational findings.
+
+Important findings included:
+
+- Lodash 4.17.21 (High): Two potential vulnerabilities reported. Scanner confidence was uncertain.
+- jQuery UI 1.12.1 (Medium): Several potential vulnerabilities reported. Scanner confidence was uncertain.
+- Missing HttpOnly flag (Medium): Some cookies were set without the HttpOnly protection.
+- Other findings included missing Referrer-Policy, weaknesses in Content-Security-Policy directives and outdated Bootstrap 4.6.2 software.
+
+Explanation:
+
+The scan identified possible weaknesses in some website components and security settings. The Lodash and jQuery UI findings require manual verification because their confidence was marked uncertain. The missing HttpOnly flag was marked as a certain finding.
+
+These results indicate areas that may require security improvements, but they do not prove that the website has been compromised.
+
+3. Suspicious URL Characteristics
+
+The investigation identified outdated software components and some weaknesses in the website's security settings. These may increase security risks if not properly addressed. However, the findings do not establish that the website is malicious.
+
+4. Conclusion
+
+URLScan.io reported no malicious classification for the website, while Cisco Talos gave it a favourable reputation. However, Pentest-Tools identified potential security weaknesses, including outdated software and cookie security issues.
+
+Overall, the website was not confirmed to be malicious, but the identified weaknesses may require further investigation and improvement.
+
+5. Screenshot Evidence
+
+1. URLScan.io – Website scan results.
+2. Cisco Talos – Website reputation results.
+3. Pentest-Tools – Scan summary and vulnerability findings.
+
