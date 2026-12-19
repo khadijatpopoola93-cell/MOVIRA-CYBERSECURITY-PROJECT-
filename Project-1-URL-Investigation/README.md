@@ -133,3 +133,13 @@ Based on the available results, the URL was not confirmed to be malicious. Howev
 1. URLScan.io – hostname and URL information.
 2. Cisco Talos – domain ownership and reputation.
 3. Pentest-Tools – scan summary and findings.
+
+---
+1. Cisco Talos
+![Cisco Talos](../IMG-20261219-WA0013(1).jpg)
+
+2. URLScan.io
+![URLScan.io](../IMG-20261219-WA0014(2).jpg)
+
+3. Pentest-Tools
+![Pentest-Tools](../Screenshot_20261219-140636_1.png)
