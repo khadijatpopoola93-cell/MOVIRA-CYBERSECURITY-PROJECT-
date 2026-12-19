@@ -84,6 +84,12 @@ Evidence 3: scanme.nmap.org Scan Results
 The exercise demonstrated how Nmap and Zenmap can be used to identify active hosts, open ports and network services. It improved my understanding of network scanning and the interpretation of port states.
 
 
+
+
+
+
+
+
 SECTION B: WIRESHARK NETWORK TRAFFIC ANALYSIS
 
 1. Aim
@@ -99,10 +105,15 @@ To capture and analyse network traffic using Wireshark and identify source IP ad
 3. Procedure
 
 i. Wireshark 5.0.0 was installed and opened successfully.
+
 ii. The Wi-Fi network interface was selected.
+
 iii. Live network traffic capture was started.
+
 iv. Google Chrome was opened on the same computer to generate network traffic.
+
 v. The captured packets were examined to identify source addresses, destination addresses and protocols.
+
 vi. The capture was stopped and saved in ".pcapng" format for further analysis.
 
 4. Results and Observations
@@ -139,3 +150,6 @@ The capture was saved in ".pcapng" format for further analysis.
 5. Conclusion
 
 The practical exercise demonstrated how Wireshark can be used to capture and analyse live network traffic. Source and destination IP addresses were identified, and different protocols, including TCP and QUIC, were observed. The exercise improved my understanding of how devices communicate across a network.
+
+Wireshark Capture Evidence.
+![Wireshark Network Traffic Analysis](../IMG-20261215-WA0016.jpg)
